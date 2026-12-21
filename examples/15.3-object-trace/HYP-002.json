@@ -1,0 +1,35 @@
+{
+  "id": "3a00b0e3-8b93-5c40-b7ba-e2d2a96ea325",
+  "object_type": "hypothesis",
+  "schema_version": "0.1",
+  "revision": 1,
+  "title": "HYP-002 \u2014 Unrelated operational failures explain the disruptions",
+  "created_at": "2026-11-05T10:05:00Z",
+  "updated_at": "2026-11-05T10:05:00Z",
+  "recorded_at": "2026-11-05T10:05:00Z",
+  "created_by": "3ee2c2ad-db32-579e-820b-aae847430c09",
+  "record_status": "active",
+  "tlp": "TLP:CLEAR",
+  "domains": [
+    "cybersecurity",
+    "critical_infrastructure"
+  ],
+  "tags": [
+    "fictional-example"
+  ],
+  "hypothesis_statement": "The observed disruptions are ordinary operational failures unrelated to the access claim.",
+  "origin_signal_ids": [
+    "7697b69e-593c-5360-9b8b-5deeabdeac2e"
+  ],
+  "hypothesis_type": "explanatory",
+  "alternative_hypothesis_ids": [
+    "b1b3c5a9-b1c4-535f-b9a8-625e1da46288"
+  ],
+  "likelihood": 0.5,
+  "confidence": "low",
+  "potential_significance": "low",
+  "disconfirmation_criteria": [
+    "Verified causes show unauthorized activity"
+  ],
+  "hypothesis_status": "investigating"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "1f94aacf-1805-5c4b-ba4c-57397b3c8bbc",
+  "object_type": "collection_requirement",
+  "schema_version": "0.1",
+  "revision": 1,
+  "title": "REQ-001 \u2014 Seek independent corroboration of the access claim",
+  "created_at": "2026-11-06T09:30:00Z",
+  "updated_at": "2026-11-06T09:30:00Z",
+  "recorded_at": "2026-11-06T09:30:00Z",
+  "created_by": "3ee2c2ad-db32-579e-820b-aae847430c09",
+  "record_status": "active",
+  "tlp": "TLP:CLEAR",
+  "domains": [
+    "cybersecurity"
+  ],
+  "tags": [
+    "fictional-example"
+  ],
+  "requirement": "Seek independent, authorized corroboration of the access claim and outage causes.",
+  "gap_ids": [
+    "5bc1166b-c62a-5341-91dc-173307c22971"
+  ],
+  "requirement_type": "hypothesis_driven",
+  "priority": "high",
+  "authorized_sources": [
+    "711430ef-e302-5832-b99d-1447a986b066"
+  ],
+  "search_parameters": {
+    "entities": [
+      "ENT-001"
+    ]
+  },
+  "collection_constraints": "Public and explicitly authorized sources only.",
+  "task_status": "pending"
+}

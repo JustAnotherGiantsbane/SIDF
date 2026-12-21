@@ -1,0 +1,49 @@
+{
+  "id": "b1b3c5a9-b1c4-535f-b9a8-625e1da46288",
+  "object_type": "hypothesis",
+  "schema_version": "0.1",
+  "revision": 1,
+  "title": "HYP-001 \u2014 Provider X may be experiencing an ongoing compromise",
+  "created_at": "2026-11-05T10:00:00Z",
+  "updated_at": "2026-11-05T10:00:00Z",
+  "recorded_at": "2026-11-05T10:00:00Z",
+  "created_by": "3ee2c2ad-db32-579e-820b-aae847430c09",
+  "record_status": "active",
+  "tlp": "TLP:CLEAR",
+  "domains": [
+    "cybersecurity"
+  ],
+  "tags": [
+    "fictional-example"
+  ],
+  "hypothesis_statement": "Provider X may be experiencing an ongoing compromise with possible downstream effects.",
+  "origin_signal_ids": [
+    "7697b69e-593c-5360-9b8b-5deeabdeac2e"
+  ],
+  "hypothesis_type": "explanatory",
+  "alternative_hypothesis_ids": [
+    "3a00b0e3-8b93-5c40-b7ba-e2d2a96ea325"
+  ],
+  "assumptions": [
+    "The advertised access is current of unknown validity."
+  ],
+  "likelihood": 0.4,
+  "confidence": "low",
+  "potential_significance": "moderate",
+  "evidence_link_ids": [
+    "7459dff6-03d0-5c03-9e1f-d751f59d3bba"
+  ],
+  "intelligence_gap_ids": [
+    "5bc1166b-c62a-5341-91dc-173307c22971"
+  ],
+  "expected_observations": [
+    "Independent reports of unauthorized access",
+    "Recurring unplanned outages"
+  ],
+  "disconfirmation_criteria": [
+    "Verified root causes of outages are unrelated to security",
+    "Access claim shown to be fabricated"
+  ],
+  "hypothesis_status": "investigating",
+  "last_assessed_at": "2026-11-06T09:00:00Z"
+}

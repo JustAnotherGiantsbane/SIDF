@@ -1,0 +1,29 @@
+{
+  "id": "cb858c97-6e78-5e7f-91c9-33d673fb58fa",
+  "object_type": "topic",
+  "schema_version": "0.1",
+  "revision": 1,
+  "title": "TOP-001 \u2014 Telecommunications sector resilience",
+  "created_at": "2026-11-01T00:00:00Z",
+  "updated_at": "2026-11-01T00:00:00Z",
+  "recorded_at": "2026-11-01T00:00:00Z",
+  "created_by": "3ee2c2ad-db32-579e-820b-aae847430c09",
+  "record_status": "active",
+  "tlp": "TLP:CLEAR",
+  "domains": [
+    "critical_infrastructure"
+  ],
+  "tags": [
+    "fictional-example"
+  ],
+  "topic_type": "emerging_issue",
+  "scope": "Regional telecommunications resilience and downstream dependencies.",
+  "member_ids": [
+    "f083471f-9068-5b83-83eb-fa7179590029",
+    "ea05aeb9-ee95-5e75-b2ac-5abc3eba8e2d",
+    "7697b69e-593c-5360-9b8b-5deeabdeac2e"
+  ],
+  "monitoring_status": "active",
+  "priority": "high",
+  "last_activity_at": "2026-11-08T09:00:00Z"
+}
