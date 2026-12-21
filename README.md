@@ -4,7 +4,7 @@ A cross-domain security intelligence discovery engine with an auditable historic
 intelligence repository. The point is **discovery through correlation**, not news
 aggregation or event tracking.
 
-Working draft. Nothing here is implemented yet.
+Working draft; a walking-skeleton store exists (see [Status](#status)).
 
 ## Start here
 
@@ -23,15 +23,38 @@ Working draft. Nothing here is implemented yet.
 
 | Path | Contents |
 |---|---|
-| `docs/` | Design drafts and review notes |
+| `docs/` | Design drafts, review notes, ADRs, acceptance tests |
 | `schema/` | Machine-readable JSON Schema (draft 2020-12) and its notes |
-| `examples/` | Validated fictional object instances |
+| `examples/` | Validated fictional object instances and the walking-skeleton demo |
+| `sidf/` | Walking-skeleton Python package (store + CLI) |
+| `db/` | Storage DDL (`schema.sql`, SQLite for the dev loop) |
 | `tools/` | `validate.py` — schema and cross-object checks |
+| `tests/` | `unittest` suite for the store and CLI |
 
 ```bash
 pip install jsonschema
-python3 tools/validate.py
+python3 tools/validate.py               # examples against the schema
+python3 -m unittest discover -s tests   # store + edge + as-of tests
 ```
+
+## Walking skeleton
+
+Append-only object store with bitemporal reads, per [ADR 0001](docs/adr/0001-physical-storage-model.md)
+and issue #13.
+
+```bash
+python3 -m sidf --db /tmp/sidf.db init-db
+python3 -m sidf --db /tmp/sidf.db put examples/15.3-object-trace/CLM-001.json
+python3 -m sidf --db /tmp/sidf.db get <uuid>
+python3 -m sidf --db /tmp/sidf.db as-of 2026-11-06T00:00:00Z          # everything known at cutoff
+python3 -m sidf --db /tmp/sidf.db edges                              # derived edge index
+bash examples/walking-skeleton-demo.sh                               # revise an object, read as-of two cutoffs
+```
+
+Writing the same revision twice is refused; a correction is a new revision
+(`revision: 2`, later `recorded_at`) and an `as-of` query before that time
+still returns the old one. `object_revision` rejects `UPDATE` and `DELETE`
+through database triggers.
 
 ## What v0.1 is
 
@@ -50,5 +73,7 @@ python3 tools/validate.py
 ## Status
 
 - **v0.1** (2026-12-21): working draft for review.
-- Next: decide the machine-readable schema and the physical storage model, and define
-  the acceptance test for whether the system discovers anything at all.
+- **Walking skeleton** (#13): schema-validated `put`/`get`/`as-of` over an append-only
+  store, with derived edges. SQLite dev backend; PostgreSQL target from ADR 0001;
+  no correlation or analysis yet.
+- Next: fill the AT-01 blanks and run the first replay (issue #9).
