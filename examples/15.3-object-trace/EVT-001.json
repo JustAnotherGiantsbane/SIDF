@@ -1,0 +1,37 @@
+{
+  "id": "8ee3c531-a86b-5407-b5da-c4a59528a3c8",
+  "object_type": "event",
+  "schema_version": "0.1",
+  "revision": 1,
+  "title": "EVT-001 \u2014 Security workforce reduction at Provider X",
+  "created_at": "2026-11-03T08:00:00Z",
+  "updated_at": "2026-11-03T08:00:00Z",
+  "recorded_at": "2026-11-03T08:00:00Z",
+  "created_by": "3ee2c2ad-db32-579e-820b-aae847430c09",
+  "record_status": "active",
+  "tlp": "TLP:CLEAR",
+  "domains": [
+    "corporate"
+  ],
+  "tags": [
+    "fictional-example"
+  ],
+  "event_type": "COR",
+  "event_subtype": "layoffs",
+  "occurred_from": "2026-10-30T00:00:00Z",
+  "time_precision": "day",
+  "discovered_at": "2026-10-31T09:00:00Z",
+  "disclosed_at": "2026-10-30T12:00:00Z",
+  "participants": [
+    {
+      "entity_id": "f083471f-9068-5b83-83eb-fa7179590029",
+      "role": "subject"
+    }
+  ],
+  "occurrence_status": "confirmed",
+  "event_status": "concluded",
+  "topic_ids": [
+    "cb858c97-6e78-5e7f-91c9-33d673fb58fa"
+  ],
+  "evidence_ids": []
+}

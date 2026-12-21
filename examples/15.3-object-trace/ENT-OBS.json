@@ -1,0 +1,23 @@
+{
+  "id": "526fcaa7-e982-5b8c-b475-f1645bb1ca14",
+  "object_type": "entity",
+  "schema_version": "0.1",
+  "revision": 1,
+  "title": "ENT-OBS \u2014 Authorized internal network monitoring",
+  "created_at": "2026-11-02T09:42:00Z",
+  "updated_at": "2026-11-02T09:42:00Z",
+  "recorded_at": "2026-11-02T09:42:00Z",
+  "created_by": "3ee2c2ad-db32-579e-820b-aae847430c09",
+  "record_status": "active",
+  "tlp": "TLP:CLEAR",
+  "domains": [
+    "cybersecurity"
+  ],
+  "tags": [
+    "fictional-example"
+  ],
+  "entity_type": "digital_infrastructure",
+  "canonical_name": "Authorized internal network monitoring (fictional)",
+  "aliases": [],
+  "resolution_confidence": 1.0
+}

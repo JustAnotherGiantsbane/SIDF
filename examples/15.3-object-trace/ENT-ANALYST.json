@@ -1,0 +1,24 @@
+{
+  "id": "3ee2c2ad-db32-579e-820b-aae847430c09",
+  "object_type": "entity",
+  "schema_version": "0.1",
+  "revision": 1,
+  "title": "ENT-ANALYST \u2014 SIDF analyst (synthetic example)",
+  "created_at": "2026-11-01T00:00:00Z",
+  "updated_at": "2026-11-01T00:00:00Z",
+  "recorded_at": "2026-11-01T00:00:00Z",
+  "created_by": "3ee2c2ad-db32-579e-820b-aae847430c09",
+  "record_status": "active",
+  "tlp": "TLP:CLEAR",
+  "domains": [
+    "cybersecurity"
+  ],
+  "tags": [
+    "fictional-example"
+  ],
+  "entity_type": "person",
+  "canonical_name": "SIDF analyst (synthetic example, not a real person)",
+  "aliases": [],
+  "resolution_confidence": 1.0,
+  "description": "Fictional analyst entity used as created_by/assessor in examples."
+}

@@ -14,7 +14,24 @@ Working draft. Nothing here is implemented yet.
   governance requirements and a phased roadmap.
 - [docs/reviews/2026-12-21-initial-review.md](docs/reviews/2026-12-21-initial-review.md) —
   independent first-pass review: what holds up, what will go wrong, and where to start.
+- [schema/sidf-0.1.schema.json](schema/sidf-0.1.schema.json) — first-pass JSON Schema
+  for the 19 object types, with [notes](schema/README.md) and 23 validated
+  [examples](examples/15.3-object-trace).
 - [Issues](../../issues) — the open design decisions from §18.2 are tracked there.
+
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| `docs/` | Design drafts and review notes |
+| `schema/` | Machine-readable JSON Schema (draft 2020-12) and its notes |
+| `examples/` | Validated fictional object instances |
+| `tools/` | `validate.py` — schema and cross-object checks |
+
+```bash
+pip install jsonschema
+python3 tools/validate.py
+```
 
 ## What v0.1 is
 

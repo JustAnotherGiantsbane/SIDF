@@ -1,0 +1,41 @@
+{
+  "id": "7697b69e-593c-5360-9b8b-5deeabdeac2e",
+  "object_type": "signal",
+  "schema_version": "0.1",
+  "revision": 1,
+  "title": "SIG-001 \u2014 Convergence around telecommunications resilience",
+  "created_at": "2026-11-05T09:00:00Z",
+  "updated_at": "2026-11-05T09:00:00Z",
+  "recorded_at": "2026-11-05T09:00:00Z",
+  "created_by": "3ee2c2ad-db32-579e-820b-aae847430c09",
+  "record_status": "active",
+  "tlp": "TLP:CLEAR",
+  "domains": [
+    "cybersecurity",
+    "critical_infrastructure",
+    "corporate"
+  ],
+  "tags": [
+    "fictional-example"
+  ],
+  "signal_type": "convergence",
+  "input_ids": [
+    "0d6df74b-b2e2-547a-bb37-5b49d17cd01d",
+    "8ee3c531-a86b-5407-b5da-c4a59528a3c8",
+    "ea05aeb9-ee95-5e75-b2ac-5abc3eba8e2d",
+    "d90dbcf2-39ca-5643-a00d-1eceadfae993"
+  ],
+  "related_entity_ids": [
+    "f083471f-9068-5b83-83eb-fa7179590029",
+    "b6bcc211-1cac-50b7-ae74-6358850a4885"
+  ],
+  "correlation_types": [
+    "temporal",
+    "dependency"
+  ],
+  "detection_method": "rule: telecom-convergence-v1",
+  "convergence_score": 0.6,
+  "false_positive_risk": 0.5,
+  "explanation": "Access claim, workforce reduction, dependency and disruptions coincide within a 90-day window.",
+  "signal_status": "investigating"
+}

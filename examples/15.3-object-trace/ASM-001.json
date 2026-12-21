@@ -1,0 +1,52 @@
+{
+  "id": "44251917-4329-5072-89c3-df54051c5b32",
+  "object_type": "assessment",
+  "schema_version": "0.1",
+  "revision": 1,
+  "title": "ASM-001 \u2014 Compromise is plausible but insufficiently substantiated",
+  "created_at": "2026-11-06T09:10:00Z",
+  "updated_at": "2026-11-06T09:10:00Z",
+  "recorded_at": "2026-11-06T09:10:00Z",
+  "created_by": "3ee2c2ad-db32-579e-820b-aae847430c09",
+  "record_status": "active",
+  "tlp": "TLP:CLEAR",
+  "domains": [
+    "cybersecurity"
+  ],
+  "tags": [
+    "fictional-example"
+  ],
+  "target_id": "b1b3c5a9-b1c4-535f-b9a8-625e1da46288",
+  "assessment_type": "hypothesis",
+  "judgment": "Compromise is plausible but insufficiently substantiated; dependency increases potential downstream impact.",
+  "assessor_id": "3ee2c2ad-db32-579e-820b-aae847430c09",
+  "likelihood": 0.4,
+  "confidence": "low",
+  "rationale": "Only an unverified claim supports the hypothesis; contradictions and alternative causes remain possible.",
+  "evidence_link_ids": [
+    "7459dff6-03d0-5c03-9e1f-d751f59d3bba"
+  ],
+  "limitations": "No independent technical corroboration is available.",
+  "methodology": "structured-hypothesis-assessment-v0",
+  "information_cutoff_at": "2026-11-06T09:00:00Z",
+  "previous_assessment_id": null,
+  "assessed_at": "2026-11-06T09:10:00Z",
+  "scores": [
+    {
+      "dimension": "severity",
+      "value": 4,
+      "scale": "ordinal-0-5",
+      "scale_version": "0.1",
+      "assessor_id": "3ee2c2ad-db32-579e-820b-aae847430c09",
+      "assessed_at": "2026-11-06T09:10:00Z",
+      "rationale": "Potential downstream impact on financial infrastructure if confirmed.",
+      "scope": "Regional financial sector"
+    },
+    {
+      "dimension": "diagnostic_value",
+      "value": 2,
+      "scale": "ordinal-0-5",
+      "scale_version": "0.1"
+    }
+  ]
+}
