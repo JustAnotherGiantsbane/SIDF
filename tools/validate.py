@@ -25,11 +25,12 @@ import pathlib
 import re
 import sys
 
-from jsonschema import Draft202012Validator, FormatChecker
-
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SCHEMA_PATH = ROOT / "schema" / "sidf-0.1.schema.json"
 DEFAULT_PATH = ROOT / "examples"
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from sidf.schema import SchemaStore  # noqa: E402
 
 UUID_RE = re.compile(
     r"^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
@@ -44,25 +45,6 @@ TEMPORAL_PAIRS = [
     ("start", "end"),
     ("created_at", "updated_at"),
 ]
-
-
-def validator_for(data, top_validator, schema, object_types):
-    """Return a validator scoped to the object's declared type.
-
-    The top-level schema dispatches via ``oneOf`` over 19 object types, which
-    produces unhelpful "not valid under any of the given schemas" messages
-    (and noise from unrelated branches). When ``object_type`` is a known type,
-    validate against that type's definition directly instead.
-    """
-    ot = data.get("object_type") if isinstance(data, dict) else None
-    if ot in object_types:
-        scoped = {
-            "$schema": schema["$schema"],
-            "$defs": schema["$defs"],
-            "$ref": f"#/$defs/{ot}",
-        }
-        return Draft202012Validator(scoped, format_checker=FormatChecker())
-    return top_validator
 
 
 def iter_json_files(paths):
@@ -105,10 +87,7 @@ def check_temporal(obj, errors):
 
 def main(argv):
     paths = argv[1:] or [DEFAULT_PATH]
-    schema = json.loads(SCHEMA_PATH.read_text())
-    validator = Draft202012Validator(schema, format_checker=FormatChecker())
-
-    object_types = {r["$ref"].rsplit("/", 1)[-1] for r in schema["oneOf"]}
+    schemas = SchemaStore()
 
     objects = {}
     per_file = {}
@@ -124,10 +103,8 @@ def main(argv):
         if not isinstance(data, dict):
             errors.append(f"{path}: top-level value must be an object")
             continue
-        active = validator_for(data, validator, schema, object_types)
-        for err in sorted(active.iter_errors(data), key=lambda e: list(e.path)):
-            loc = "/".join(str(x) for x in err.path) or "(root)"
-            errors.append(f"{path}: schema: {loc}: {err.message}")
+        for msg in schemas.validate(data):
+            errors.append(f"{path}: schema: {msg}")
         oid = data.get("id")
         if isinstance(oid, str):
             if oid in objects:
